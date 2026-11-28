@@ -428,18 +428,18 @@ async def list_platforms(
 
 def main():
     # Default port
-    port = 8000
+    port = 8642
 
     # Check if a custom port is provided as a command-line argument
     if len(sys.argv) > 1:
         # Check if '--help' is passed as an argument
         if '--help' in sys.argv or '-h' in sys.argv:
-            print("\nUsage: volttron-platform-lookup [optional port number. defaults to 8000]\n")
+            print("\nUsage: volttron-platform-lookup [optional port number. defaults to 8642]\n")
             return
         try:
             port = int(sys.argv[1])
         except ValueError:
-            print("Invalid port number. Using default port 8000.")
+            print("Invalid port number. Using default port 8642.")
 
     import uvicorn
     uvicorn.run("platform_lookup.app:app", host="0.0.0.0", port=port)
