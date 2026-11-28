@@ -20,7 +20,7 @@ A FastAPI-based microservice for managing platform registrations and lookups. Th
 ## Installation
 
 1. From pypi
-  
+
    ```bash
    pip install volttron-platform-lookup
    ```
@@ -39,11 +39,11 @@ A FastAPI-based microservice for managing platform registrations and lookups. Th
 1. Start the server:
 
    ```bash
-   volttron-platform-lookup <optional port. defaults to 8000>
+   volttron-platform-lookup <optional port. defaults to 8642>
    ```
 
-2. The API will be available at `http://localhost:8000`
-3. Access the API documentation at `http://localhost:8000/docs`
+2. The API will be available at `http://localhost:8642`
+3. Access the API documentation at `http://localhost:8642/docs`
 
 ## API Endpoints
 
